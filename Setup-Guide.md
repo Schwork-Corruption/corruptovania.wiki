@@ -18,7 +18,7 @@ This guide assumes that you are using Windows 10 or later. This guide will be us
 |**__[First-Time Setup](#First-Time-Setup)__**<br>These steps should only be needed to done once for the first-time setup. |
 |**__[Optional Addons](#Optional-Add-Ons)__**<br>Additional patches and tools for Corruption Randomizer |
 |**__[Randomizing the Game](#Randomizing-the-Game)__**<br>You'll need to do perform these steps each time to generate a new seed to play. |
-|**__[(Optional) Making a Game Image to Play on Console](#Optional-Making-a-Game-Image-to-Play-on-Console)__**<br>Only needed if you want to build WBFS images to play the randomized game on a real Wii with a game loader.|
+|**__[(Optional) Making the Game Playable on Console](#Optional-Making-the-Game-Playable-on-Console)__**<br>Only needed if you want to build WBFS images to play the randomized game on a real Wii with a game loader.|
 
 ## First-Time Setup
 These steps should only be needed to done once for the first-time setup:
@@ -99,9 +99,8 @@ Season to taste, enjoy.
 
 ***
 
-## **(Optional) Making a Game Image to Play on Console**
-Corruption Randomizer can be played on a real [homebrew-enabled Wii or Wii U (Wii Mode)](https://wii.hacks.guide/) with a [game loader](https://wii.hacks.guide/wii-loaders) if the game is rebuilt to a WBFS or ISO image.  
-This may also useful if you'd like to store different copies of randomized games.  
+## **(Optional) Making the Game Playable on Console**
+Corruption Randomizer can be played on a real Wii or Wii U (Wii Mode) [with homebrew](https://wii.hacks.guide/) using a [game loader](https://wii.hacks.guide/wii-loaders) if the game is rebuilt to a WBFS or ISO image.  
 
 ### WIT Method to Build a WBFS Image
 Recommended for use with a game loader on a real Wii.
