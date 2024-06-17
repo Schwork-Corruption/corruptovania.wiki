@@ -1,5 +1,3 @@
-# Setup Guide
- 
 > [!Important]  
 > **This guide is intended for the [Metroid Prime Randomizer Discord Server](https://discord.com/invite/WWGcay6).**  
 > You will need to join that server to download required files.  
@@ -10,7 +8,9 @@ Use Corruptovania to create a seed/layout, use the MP3Randomizer patcher to patc
 As Corruptovania is an unofficial fork of Randovania, do not expect official support for this. That said, you may ask for help with setting up or playing the Randomizer in [#corruption-help](https://discord.com/channels/458432177223368704/772884568679383080).  
 
 
-If you're looking for a video guide, see [Schwartz Ghandi's video](https://www.youtube.com/watch?v=BGKt6qHWGjA)  
+If you're looking for a video guide, see [Schwartz Ghandi's video](https://www.youtube.com/watch?v=BGKt6qHWGjA).  
+(Do note that this video references the older versions of Randovania - you will want to follow this with Corruptovania instead of Randovania.)    
+  
 This guide assumes that you are using Windows 10 or later. This guide will be using the USA copy of the game (RM3E01).  
 (Note: The Trilogy version of Prime 3 will not work.)  
 | Contents  
