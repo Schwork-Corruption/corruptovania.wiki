@@ -109,7 +109,7 @@ Recommended for use with a game loader on a real Wii.
 These steps should only be needed to done once.
   - Visit [WIT Downloads](<https://wit.wiimm.de/download.html#os-cygwin64>) and download the latest release for *Cygwin/64-bit (Windows)* 
   - Extract it
-  - In the extracted folder, run *windows-install.exe*
+  - In the extracted folder, run `windows-install.exe`
 - **After Randomizing the Game**
   - Run `CreateWBFS.bat`
   - The new randomized RM3E01.wbfs will be in the *MP3Randomizer\wbfs\Metroid Prime 3 - Corruption [RM3E01]* folder
@@ -122,7 +122,7 @@ A copy of NODTool is included, so there is no need for additional downloads.
 * **After Randomizing the Game**
   - Launch Command Prompt
   - `cd` to the MP3Randomizer folder
-  - Run
+  - Run  
   ```.\nodtool\nodtool.exe makewii ".\game_files" ".\wbfs\Metroid Prime 3 - Corruption [RM3E01]\RM3E01.iso"```  
 ![285496655-4ce2dbfd-3f9f-402c-8626-5503068a0f93](https://github.com/Schwork-Corruption/corruptovania/assets/15365192/191725cc-e512-4742-93a5-e925fa1f4596)
   - The new randomized RM3E01.iso will be in the *MP3Randomizer\wbfs\Metroid Prime 3 - Corruption [RM3E01]* folder.
