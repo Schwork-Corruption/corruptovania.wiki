@@ -54,9 +54,10 @@ Additional patches and tools for Corruption Randomizer
 | Addon | Description | Links |
 |-------|-------------|-------|
 | [**__MP3Update__**](https://github.com/MrMiguel211/MP3Update)<br>(Strongly Recommended) | Randomizer-related fixes and improvement patches for Corruption. Install to the MP3Randomizer folder.<br>Lists of changes can be found on the [Releases page](https://github.com/MrMiguel211/MP3Update/releases)| [Home](https://github.com/MrMiguel211/MP3Update)<br>[Download](https://github.com/MrMiguel211/MP3Update/releases)  |
-| [**__Corruption Save Location Patcher__**](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)  | On its own, Corruption Randomizer uses the same save slots as the vanilla Corruption game. To have the randomized game save to its own seperate save slots, you can use this patcher.<br>Can be used in conjuction with [these batch scripts](#Batch-Scripts-to-Build-an-WBFS-or-CISO-Image-with-SaveLocationPatcher) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go | [Home](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)<br>[Download](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher/releases) |
 | [**__MPItemTracker__**](https://github.com/UltiNaruto/MPItemTracker) | An automatic item tracker that can be used with Corruption Randomizer in Dolphin. | [Home](https://github.com/UltiNaruto/MPItemTracker)<br>[Download](https://github.com/UltiNaruto/MPItemTracker/releases) | |
 | [**__Wiimms ISO Tools__**](#wit-method-to-build-a-wbfs-image) | Only needed if you want to build WBFS images to play the randomized game on a real Wii with a game loader.<br>See [WIT Method to Build a WBFS Image](#wit-method-to-build-a-wbfs-image)<br>*This is **not** needed if you will be playing on Dolphin Emulator or the PrimeHack fork.* | [Home](https://wit.wiimm.de/wit/)<br>[Download](https://wit.wiimm.de/download.html) |
+<!-- Removed until working again --
+| [**__Corruption Save Location Patcher__**](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)  | On its own, Corruption Randomizer uses the same save slots as the vanilla Corruption game. To have the randomized game save to its own seperate save slots, you can use this patcher.<br>Can be used in conjuction with [these batch scripts](#Batch-Scripts-to-Build-an-WBFS-or-CISO-Image-with-SaveLocationPatcher) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go | [Home](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)<br>[Download](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher/releases) | -->
 *** 
 
 ## Randomizing the Game
@@ -127,5 +128,6 @@ A copy of NODTool is included, so there is no need for additional downloads.
 ![285496655-4ce2dbfd-3f9f-402c-8626-5503068a0f93](https://github.com/Schwork-Corruption/corruptovania/assets/15365192/191725cc-e512-4742-93a5-e925fa1f4596)
   - The new randomized RM3E01.iso will be in the *MP3Randomizer\wbfs\Metroid Prime 3 - Corruption [RM3E01]* folder.
 
+<!-- Removed until working again --
 ### Batch Scripts to Build an WBFS or CISO Image with SaveLocationPatcher
-[UltiNaruto's batch scripts in #corruption-help](https://discord.com/channels/458432177223368704/772884568679383080/1124040094291083314) can be used in conjunction with [UltiNaruto/CorruptionSaveLocationPatcher](#Optional-Add-Ons) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go.
+[UltiNaruto's batch scripts in #corruption-help](https://discord.com/channels/458432177223368704/772884568679383080/1124040094291083314) can be used in conjunction with [UltiNaruto/CorruptionSaveLocationPatcher](#Optional-Add-Ons) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go. -->
