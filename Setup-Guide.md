@@ -70,7 +70,7 @@ you can make a vanilla ISO that is pre-patched with MP3Update to use as an Input
 
 * Place your vanilla Corruption ISO in the `iso` folder, named as `mp3.iso`
 
-* With the files downloaded and extracted, the `gollop_mp3_patcher` folder should contain the same files and folders as this screenshot:
+* With the files downloaded and extracted, the `gollop_mp3_patcher` folder should contain the same files and folders as this screenshot:  
   ![image](https://github.com/user-attachments/assets/36566007-0a52-4f23-b6da-bc3f5fb01007)
 
 * Run `ExtractIso.bat`  
