@@ -1,15 +1,15 @@
 > [!Note] 
 > Corruptovania, as of version 1.2.1c, now comes included with Gollop's patcher built in.  
-> There is no longer any need to download the patcher seperately!  
+> There is no longer any need to download the patcher seperately.  
 >   
-> For the older Corruptovania releases that do require downloading the patcher seperately, see [the previous guide for old Versions of Corruptovania](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide/42e93373a2f565b10793d1dfbc287f3d215fc24e)
+> For older Corruptovania releases that do require downloading the patcher seperately, see [the previous guide for old Versions of Corruptovania](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide/42e93373a2f565b10793d1dfbc287f3d215fc24e)
 
-While Corruptovania can create randomized seeds for Metroid Prime 3: Corruption and comes included with Gollop's Patcher to patch the game.
+Corruptovania can create and export randomized games for Metroid Prime 3: Corruption
 
 As Corruptovania is an unofficial fork of Randovania, do not expect official support for this. That said, you may ask for help with setting up or playing the Randomizer in [#corruption-help](https://discord.com/channels/458432177223368704/772884568679383080) [(Server Invite Link)](https://discord.com/invite/WWGcay6).  
 
-This guide assumes that you are using Windows 10 or later.    
-This guide will be using the USA copy of the game (RM3E01). (The Trilogy version of Prime 3 will not work.)
+This guide assumes that you are using Windows 10 or later.      
+This guide will be using the USA copy of the game (RM3E01). The Trilogy version of Prime 3 will not work.
 
 ## First-Time Setup
 These steps should only be needed to done once for the first-time setup:
