@@ -58,7 +58,7 @@ you can make a vanilla ISO that is pre-patched with MP3Update to use as an Input
 * In File Explorer, navigate to `Corruptovania` > `_internal` > `data`, and copy the `gollop_mp3_patcher` to a different folder, such as your Desktop folder.
 
 * Download `CreatePatchedISO.bat` and place it into the `gollop_mp3_patcher` folder.  
-  To download, right-click this link: [CreatePatchedISO.bat](https://gist.githubusercontent.com/Nystrata/562b0f1f4079abd5412ed819c16d7ee8/raw/e42c4a45ee58cb9696aeba107ad0801be1dbd214/CreatePatchedISO.bat) and click `Save link as...`
+  To download, right-click this link: [CreatePatchedISO.bat](https://gist.githubusercontent.com/Nystrata/562b0f1f4079abd5412ed819c16d7ee8/raw/81828ac77326554c491af6328eaf7a9814a6509f/CreatePatchedISO.bat) and click `Save link as...`
 
 * Download [MP3Update](https://github.com/MrMiguel211/MP3Update/releases) and extract it's contents into the `gollop_mp3_patcher` folder  
 
