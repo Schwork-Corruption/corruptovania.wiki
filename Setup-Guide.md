@@ -10,7 +10,7 @@ As Corruptovania is an unofficial fork of [Randovania](https://randovania.org/),
 That said, you may ask for help with setting up or playing the Randomizer in [#corruption-help](https://discord.com/channels/458432177223368704/772884568679383080) in the [Metroid Prime Randomizer Discord server](https://discord.com/invite/WWGcay6).  
 
 This guide assumes that you are using Windows 10 or later.      
-The patcher is compatible with the standalone NTSC-U (R3ME01) and the PAL (R3MP01) versions of the game.  
+The randomizer is compatible with the standalone NTSC-U (R3ME01) and the PAL (R3MP01) versions of the game.  
 It is not compatible with the *Metroid Prime: Trilogy* version of the game.
 
 ## Downloads and Installation 
@@ -47,8 +47,8 @@ Additional patches and tools for Corruption Randomizer
 
 | Addon | Description | Links |
 |-------|-------------|-------|
-| [**__MP3Update__**](https://github.com/MrMiguel211/MP3Update)<br> | Randomizer-related fixes and improvement patches for Corruption.<br>Lists of changes can be found on the [Releases page](https://github.com/MrMiguel211/MP3Update/releases).<br>To use with Corruptovania, see [Installation Notes](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide/_edit#using-mp3update-with-corruptovania)| [Home](https://github.com/MrMiguel211/MP3Update)<br>[Download](https://github.com/MrMiguel211/MP3Update/releases)<br>[Installation Notes](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide/_edit#using-mp3update-with-corruptovania)  |
-| [**__MPItemTracker__**](https://github.com/UltiNaruto/MPItemTracker) | An automatic item tracker that can be used with Corruption Randomizer in Dolphin.<br>While Corruptovania has its own automatic item tracker, this tracker is displayed on-top of Dolphin rather than in a separate window. | [Home](https://github.com/UltiNaruto/MPItemTracker)<br>[Download](https://github.com/UltiNaruto/MPItemTracker/releases) | |
+| [**__MP3Update__**](https://github.com/MrMiguel211/MP3Update)<br> | Randomizer-related fixes and improvement patches for Corruption.<br>Lists of changes can be found on the [Releases page](https://github.com/MrMiguel211/MP3Update/releases).<br>To use with Corruptovania, see [Installation Notes](#using-mp3update-with-corruptovania)| [Home](https://github.com/MrMiguel211/MP3Update)<br>[Download](https://github.com/MrMiguel211/MP3Update/releases)<br>[Installation Notes](#using-mp3update-with-corruptovania)  |
+| [**__MPItemTracker__**](https://github.com/UltiNaruto/MPItemTracker) | An automatic item tracker that can be used with Corruption Randomizer in Dolphin.<br>While Corruptovania has its own automatic item tracker, this tracker is displayed on-top of Dolphin rather than in a separate window. | [Home](https://github.com/UltiNaruto/MPItemTracker)<br>[Download](https://github.com/UltiNaruto/MPItemTracker/releases) |
 <!-- Removed until working again --
 | [**__Corruption Save Location Patcher__**](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)  | On its own, Corruption Randomizer uses the same save slots as the vanilla Corruption game. To have the randomized game save to its own seperate save slots, you can use this patcher.<br>Can be used in conjuction with [these batch scripts](#Batch-Scripts-to-Build-an-WBFS-or-CISO-Image-with-SaveLocationPatcher) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go | [Home](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)<br>[Download](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher/releases) | -->
 
