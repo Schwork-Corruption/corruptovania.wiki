@@ -4,7 +4,7 @@
 >   
 > For older Corruptovania releases that do require downloading the patcher seperately, see [the previous guide for old Versions of Corruptovania](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide/42e93373a2f565b10793d1dfbc287f3d215fc24e)
 
-Corruptovania can create and export randomized games for Metroid Prime 3: Corruption.
+Corruptovania can create and export randomized games for *Metroid Prime 3: Corruption*.
 
 As Corruptovania is an unofficial fork of [Randovania](https://randovania.org/), do not expect official support for this.  
 That said, you may ask for help with setting up or playing the Randomizer in [#corruption-help](https://discord.com/channels/458432177223368704/772884568679383080) in the [Metroid Prime Randomizer Discord server](https://discord.com/invite/WWGcay6).  
@@ -25,14 +25,14 @@ Download and extract [the latest release of Dolphin Emulator](https://dolphin-em
 > However, you may encounter PrimeHack-specific issues while doing so. 
 
 ## Randomizing the Game
-Launch Corruptovania and generate a seed for Metroid Prime 3: Corruption:  
+Launch Corruptovania and generate a seed for *Metroid Prime 3: Corruption*:  
 `Games` tab → `Metroid Prime 3: Corruption` → `Play` → Select or make a new preset → `Generate`  
 When the game finishes generating, the Game Details window should appear.
 
 If you would like to configure cosmetics, click `Customize Cosmetic options`.
 
 To export the game, click `Export Game`. Follow the prompts to export your randomized game.
-- For *Input File (Vanilla Wii ISO)*, browse and select your dumped Metroid Prime 3: Corruption disc ISO.
+- For *Input File (Vanilla Wii ISO)*, browse and select your dumped *Metroid Prime 3: Corruption* disc ISO.
 - For *Output File*, browse and select a location to place the randomized game file.  
 > [!Note] 
 > ISO is currently the only supported format for exporting.   
