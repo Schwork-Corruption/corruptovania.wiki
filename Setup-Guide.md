@@ -1,8 +1,7 @@
-> [!Note] 
-> Corruptovania, as of version 1.2.1c, now comes included with Gollop's patcher built in.  
-> There is no longer any need to download the patcher seperately.  
->   
-> For older Corruptovania releases that do require downloading the patcher seperately, see [the previous guide for old Versions of Corruptovania](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide/42e93373a2f565b10793d1dfbc287f3d215fc24e)
+> [!Note]   
+> Older Corruptovania releases before 1.2.1c require downloading the patcher seperately. See the [previous version of this guide](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide/42e93373a2f565b10793d1dfbc287f3d215fc24e) for more info.
+
+# Setup Guide
 
 Corruptovania can create and export randomized games for *Metroid Prime 3: Corruption*.
 
@@ -26,14 +25,14 @@ Download and extract [the latest release of Dolphin Emulator](https://dolphin-em
 
 ## Randomizing the Game
 Launch Corruptovania and generate a seed for *Metroid Prime 3: Corruption*:  
-`Games` tab → `Metroid Prime 3: Corruption` → `Play` → Select or make a new preset → `Generate`  
+`Play a new solo game` in the Welcome tab → `Metroid Prime 3: Corruption` → `Play` → Select or make a new preset → `Generate`  
 When the game finishes generating, the Game Details window should appear.
 
 If you would like to configure cosmetics, click `Customize Cosmetic options`.
 
 To export the game, click `Export Game`. Follow the prompts to export your randomized game.
-- For *Input File (Vanilla Wii ISO)*, browse and select your dumped *Metroid Prime 3: Corruption* disc ISO.
-- For *Output File*, browse and select a location to place the randomized game file.  
+- For Input File (Vanilla Wii ISO), browse and select your dumped *Metroid Prime 3: Corruption* disc ISO.
+- For Output File, browse and select a location to place the randomized game file.  
 > [!Note] 
 > ISO is currently the only supported format for exporting.   
 > WBFS support is planned for the future. In the meantime, software like [Wii Backup Manager](https://wii.hacks.guide/wii-backups.html#using-wii-backup-manager) can convert your games to WBFS format.
@@ -53,27 +52,32 @@ Additional patches and tools for Corruption Randomizer
 | [**__Corruption Save Location Patcher__**](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)  | On its own, Corruption Randomizer uses the same save slots as the vanilla Corruption game. To have the randomized game save to its own seperate save slots, you can use this patcher.<br>Can be used in conjuction with [these batch scripts](#Batch-Scripts-to-Build-an-WBFS-or-CISO-Image-with-SaveLocationPatcher) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go | [Home](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)<br>[Download](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher/releases) | -->
 
 ### Using MP3Update with Corruptovania
-While Corruptovania does not automatically apply MP3Update patches when exporting, 
+While Corruptovania does not automatically apply [MP3Update](https://github.com/MrMiguel211/MP3Update) patches when exporting, 
 you can make a vanilla ISO that is pre-patched with MP3Update to use as an Input ISO for Corruptovania:
 
-> [!Important]
-> You will need to join the [Metroid Prime Randomizer Discord Server](https://discord.com/invite/WWGcay6) to certain download files.
+* In File Explorer, navigate to `Corruptovania` > `_internal` > `data`, and copy the `gollop_mp3_patcher` to a different folder, such as your Desktop folder.
 
-Download [Gollop's MP3Randomizer.7z in #corruption-general](https://discord.com/channels/458432177223368704/758832290838216704/782198313263956029) and extract the files to a new folder named `MP3Randomizer`  
-Download [CreatePatchedISO.bat in #corruption-general](https://discord.com/channels/458432177223368704/758832290838216704/1287983213410652240) and place `CreatePatchedISO.bat` into `MP3Randomizer` Folder  
-Download [MP3Update](https://github.com/MrMiguel211/MP3Update/releases) and extract it's contents into the `MP3Randomizer` Folder  
+* Download CreatePatchedISO.bat and place it into the `gollop_mp3_patcher`.  
+  To download, right-click this link: [CreatePatchedISO.bat](https://gist.githubusercontent.com/Nystrata/562b0f1f4079abd5412ed819c16d7ee8/raw/e42c4a45ee58cb9696aeba107ad0801be1dbd214/CreatePatchedISO.bat) and click `Save link as...`
 
-Navigate to the `MP3Randomizer` folder  
-With the files downloaded and extracted, the MP3Randomizer should contain the same files and folders as this screenshot:
-![image](https://github.com/user-attachments/assets/9afb6107-94a6-412e-8cf1-c500cfd598d7)
+* Download [MP3Update](https://github.com/MrMiguel211/MP3Update/releases) and extract it's contents into the `gollop_mp3_patcher` folder  
 
-Place your vanilla Corruption ISO in the `iso` folder, named as `mp3.iso`
+* Navigate to the `gollop_mp3_patcher` folder  
 
-Run `ExtractIso.bat`  
+* Create a new folder called `iso`.
 
-Run `MP3Update.bat`
+* Create a new folder called `paks`.
 
-Run `CreatePatchedISO.bat`
+* Place your vanilla Corruption ISO in the `iso` folder, named as `mp3.iso`
+
+* With the files downloaded and extracted, the `gollop_mp3_patcher` folder should contain the same files and folders as this screenshot:
+  ![image](https://github.com/user-attachments/assets/36566007-0a52-4f23-b6da-bc3f5fb01007)
+
+* Run `ExtractIso.bat`  
+
+* Run `MP3Update.bat`
+
+* Run `CreatePatchedISO.bat`
 
 When this is finished, `mp3_patched.iso` should appear in the `iso` folder. This is the vanilla game patched with MP3Update.  
 You may now use `mp3_patched.iso` as an Input File when exporting the game in Corruptovania.
