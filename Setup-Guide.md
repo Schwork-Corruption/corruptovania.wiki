@@ -8,13 +8,8 @@ While Corruptovania can create randomized seeds for Metroid Prime 3: Corruption 
 
 As Corruptovania is an unofficial fork of Randovania, do not expect official support for this. That said, you may ask for help with setting up or playing the Randomizer in [#corruption-help](https://discord.com/channels/458432177223368704/772884568679383080) [(Server Invite Link)](https://discord.com/invite/WWGcay6).  
 
-
-If you're looking for a video guide, see [Schwartz Ghandi's video](https://www.youtube.com/watch?v=BGKt6qHWGjA).  
-(Do note that this video references the older versions of Randovania - you will want to follow this with Corruptovania instead of Randovania.)    
-  
 This guide assumes that you are using Windows 10 or later.    
-This guide will be using the USA copy of the game (RM3E01).
-(Note: The Trilogy version of Prime 3 will not work.)  
+This guide will be using the USA copy of the game (RM3E01). (The Trilogy version of Prime 3 will not work.)
 
 ## First-Time Setup
 These steps should only be needed to done once for the first-time setup:
