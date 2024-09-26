@@ -1,2 +1,2 @@
-Welcome to the corruptovania wiki!  
-***See the [Setup Guide](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide)***
+Welcome to the Corruptovania wiki!  
+# **[Click here for the <u>Setup Guide<u/>](https://github.com/Schwork-Corruption/corruptovania/wiki/Setup-Guide)**
