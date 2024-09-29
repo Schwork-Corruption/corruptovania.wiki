@@ -3,7 +3,7 @@
 
 # Setup Guide
 
-Corruptovania can create and export randomized games for *Metroid Prime 3: Corruption*.
+Corruptovania can create and export randomized games for *Metroid Prime 3: Corruption* that is playable with [Dolphin Emulator](https://dolphin-emu.org/download/) or on a real Wii/Wii U with a [homebrew game loader](https://wii.hacks.guide/wii-loaders).
 
 As Corruptovania is an unofficial fork of [Randovania](https://randovania.org/), do not expect official support for this.  
 That said, you may ask for help with setting up or playing the Randomizer in [#corruption-help](https://discord.com/channels/458432177223368704/772884568679383080) in the [Metroid Prime Randomizer Discord server](https://discord.com/invite/WWGcay6).  
@@ -18,11 +18,6 @@ You can follow [these instructions](<https://wii.guide/dump-games.html>) to obta
 
 Download and extract [the latest Corruptovania release](https://github.com/Schwork-Corruption/corruptovania/releases).
 
-Download and extract [the latest release of Dolphin Emulator](https://dolphin-emu.org/download/#releases).
-> [!WARNING]  
-> Community members report that this Randomizer may be playable with [PrimeHack](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime).  
-> However, you may encounter PrimeHack-specific issues while doing so. 
-
 ## Randomizing the Game
 Launch Corruptovania and generate a seed for *Metroid Prime 3: Corruption*:  
 `Play a new solo game` in the Welcome tab → `Metroid Prime 3: Corruption` → `Play` → Select or make a new preset → `Generate`  
@@ -33,13 +28,10 @@ If you would like to configure cosmetics, click `Customize Cosmetic options`.
 To export the game, click `Export Game`. Follow the prompts to export your randomized game.
 - For Input File (Vanilla Wii ISO), browse and select your dumped *Metroid Prime 3: Corruption* disc ISO.
 - For Output File, browse and select a location to place the randomized game file.  
-> [!Note] 
-> ISO is currently the only supported format for exporting.   
-> WBFS support is planned for the future. In the meantime, software like [Wii Backup Manager](https://wii.hacks.guide/wii-backups.html#using-wii-backup-manager) can convert your games to WBFS format.
- 
+  Exporting as WBFS is recommended if you plan to play this on a Wii/Wii U with a [homebrew game loader](https://wii.hacks.guide/wii-loaders#game-directory-structure).
 
-Finally, open the exported ISO with Dolphin.  
-  Enjoy!
+Finally, play the exported game in Dolphin or your console game loader.  
+Enjoy!
 
 ## Optional Add-Ons
 Additional patches and tools for Corruption Randomizer
@@ -58,7 +50,7 @@ you can make a vanilla ISO that is pre-patched with MP3Update to use as an Input
 * In File Explorer, navigate to `Corruptovania` > `_internal` > `data`, and copy the `gollop_mp3_patcher` to a different folder, such as your Desktop folder.
 
 * Download `CreatePatchedISO.bat` and place it into the `gollop_mp3_patcher` folder.  
-  To download, right-click this link: [CreatePatchedISO.bat](https://gist.githubusercontent.com/SchwartzGandhi/15efd6304a94ad4b788f164deefeeca6/raw/07a6ac7a40526ed66382d22f37d430be0da8f99f/CreatePatchedISO.bat) and click `Save link as...`
+  To download, right-click this link: [CreatePatchedISO.bat](https://gist.githubusercontent.com/SchwartzGandhi/15efd6304a94ad4b788f164deefeeca6/raw/39f243bb4d9d1885964606f84c6ffe32e670a915/CreatePatchedISO.bat) and click `Save link as...`
 
 * Download [MP3Update](https://github.com/MrMiguel211/MP3Update/releases) and extract it's contents into the `gollop_mp3_patcher` folder  
 
