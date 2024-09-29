@@ -3,7 +3,7 @@
 
 # Setup Guide
 
-Corruptovania can create and export randomized games for *Metroid Prime 3: Corruption* that is playable with [Dolphin Emulator](https://dolphin-emu.org/download/) or on a real Wii/Wii U with a [homebrew game loader](https://wii.hacks.guide/wii-loaders).
+Corruptovania can create and export randomized games for *Metroid Prime 3: Corruption* that is playable with [Dolphin Emulator](https://dolphin-emu.org/download/) or on a real Wii/Wii U with a [backup loader](https://wii.hacks.guide/wii-loaders).
 
 As Corruptovania is an unofficial fork of [Randovania](https://randovania.org/), do not expect official support for this.  
 That said, you may ask for help with setting up or playing the Randomizer in [#corruption-help](https://discord.com/channels/458432177223368704/772884568679383080) in the [Metroid Prime Randomizer Discord server](https://discord.com/invite/WWGcay6).  
@@ -28,9 +28,9 @@ If you would like to configure cosmetics, click `Customize Cosmetic options`.
 To export the game, click `Export Game`. Follow the prompts to export your randomized game.
 - For Input File (Vanilla Wii ISO), browse and select your dumped *Metroid Prime 3: Corruption* disc ISO.
 - For Output File, browse and select a location to place the randomized game file.  
-  Exporting as WBFS is recommended if you plan to play this on a Wii/Wii U with a [homebrew game loader](https://wii.hacks.guide/wii-loaders#game-directory-structure).
+  Exporting as WBFS is recommended if you plan to play this on a Wii/Wii U with a [backup loader](https://wii.hacks.guide/wii-loaders#game-directory-structure).
 
-Finally, play the exported game in Dolphin or your console game loader.  
+Finally, play the exported game in Dolphin or your console's backup loader.  
 Enjoy!
 
 ## Optional Add-Ons
