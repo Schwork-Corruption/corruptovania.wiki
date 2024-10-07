@@ -38,36 +38,8 @@ Additional patches and tools for Corruption Randomizer
 
 | Addon | Description | Links |
 |-------|-------------|-------|
-| [**__MP3Update__**](https://github.com/MrMiguel211/MP3Update)<br> | Randomizer-related fixes and improvement patches for Corruption.<br>Lists of changes can be found on the [Releases page](https://github.com/MrMiguel211/MP3Update/releases).<br>To use with Corruptovania, see [Installation Notes](#using-mp3update-with-corruptovania)| [Home](https://github.com/MrMiguel211/MP3Update)<br>[Download](https://github.com/MrMiguel211/MP3Update/releases)<br>[Installation Notes](#using-mp3update-with-corruptovania)  |
+| [**__MP3Update__**](https://github.com/MrMiguel211/MP3Update)<br> | Randomizer-related fixes and improvement patches for Corruption.<br>Lists of changes can be found on the [Releases page](https://github.com/MrMiguel211/MP3Update/releases).<br>MP3Update is now included with Corruptovania: To apply it, enable it in your preset: `Game Modifications` > `Quality of Life`| [Home](https://github.com/MrMiguel211/MP3Update) |
 | [**__MPItemTracker__**](https://github.com/UltiNaruto/MPItemTracker) | An automatic item tracker that can be used with Corruption Randomizer in Dolphin.<br>While Corruptovania has its own automatic item tracker, this tracker is displayed on-top of Dolphin rather than in a separate window. | [Home](https://github.com/UltiNaruto/MPItemTracker)<br>[Download](https://github.com/UltiNaruto/MPItemTracker/releases) |
 <!-- Removed until working again --
 | [**__Corruption Save Location Patcher__**](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)  | On its own, Corruption Randomizer uses the same save slots as the vanilla Corruption game. To have the randomized game save to its own seperate save slots, you can use this patcher.<br>Can be used in conjuction with [these batch scripts](#Batch-Scripts-to-Build-an-WBFS-or-CISO-Image-with-SaveLocationPatcher) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go | [Home](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)<br>[Download](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher/releases) | -->
 
-### Using MP3Update with Corruptovania
-While Corruptovania does not automatically apply [MP3Update](https://github.com/MrMiguel211/MP3Update) patches when exporting, 
-you can make a vanilla ISO that is pre-patched with MP3Update to use as an Input ISO for Corruptovania:
-
-* In File Explorer, navigate to `Corruptovania` > `_internal` > `data`, and copy the `gollop_mp3_patcher` to a different folder, such as your Desktop folder.
-
-* Download `CreatePatchedISO.bat` and place it into the `gollop_mp3_patcher` folder.  
-  To download, right-click this link: [CreatePatchedISO.bat](https://gist.githubusercontent.com/SchwartzGandhi/15efd6304a94ad4b788f164deefeeca6/raw/39f243bb4d9d1885964606f84c6ffe32e670a915/CreatePatchedISO.bat) and click `Save link as...`
-
-* Download [MP3Update](https://github.com/MrMiguel211/MP3Update/releases) and extract it's contents into the `gollop_mp3_patcher` folder  
-
-* Navigate to the `gollop_mp3_patcher` folder  
-
-* Create a new folder called `iso`.
-
-* Create a new folder called `paks`.
-
-* Place your vanilla Corruption ISO in the `iso` folder, named as `mp3.iso`
-
-* With the files downloaded and extracted, the `gollop_mp3_patcher` folder should contain the same files and folders as this screenshot:  
-  ![image](https://github.com/user-attachments/assets/36566007-0a52-4f23-b6da-bc3f5fb01007)
-
-* Run `ExtractIso.bat`  
-
-* Run `CreatePatchedISO.bat`
-
-When this is finished, `mp3_patched.iso` should appear in the `iso` folder. This is the vanilla game patched with MP3Update.  
-You may now use `mp3_patched.iso` as an Input File when exporting the game in Corruptovania.
