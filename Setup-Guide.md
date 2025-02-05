@@ -48,7 +48,8 @@ Additional patches and tools for Corruption Randomizer
 Exporting the randomized game as WBFS is recommended if you plan to play this on a Wii/Wii U.  
 
 To play on a real Wii or Wii U console, you'll need to setup the Homebrew Channel, custom IOS, and a Wii backup loader.   
-**You can follow these steps at [Wii Hacks Guide](https://wii.hacks.guide/) to set that up on your console.**
+  * You can follow these steps at [Wii Hacks Guide](https://wii.hacks.guide/) to set up the Homebrew Chaannel and custom IOS.
+  * Then see [Wii Backup Loaders | Wii Hacks Guide](https://wii.hacks.guide/wii-loaders.html) for information on using Wii Backup Loaders.
 
 Wii backup loaders need the game to be placed in a [specific location](https://wii.hacks.guide/wii-loaders.html#game-directory-structure) on your portable drive.  
 On Windows, that file path is  
