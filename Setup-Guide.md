@@ -28,7 +28,7 @@ If you would like to configure cosmetics, click `Customize Cosmetic options`.
 To export the game, click `Export Game`. Follow the prompts to export your randomized game.
 - For Input File (Vanilla Wii ISO), browse and select your dumped *Metroid Prime 3: Corruption* disc ISO.
 - For Output File, browse and select a location to place the randomized game file.  
-  Exporting as WBFS is recommended if you plan to play this on a Wii/Wii U with a [backup loader](https://wii.hacks.guide/wii-loaders#game-directory-structure).
+  Exporting as WBFS is recommended if you plan to play this on a Wii/Wii U. See [Playing on a Real Wii or Wii U Console](#playing-on-a-real-wii-or-wii-u-console) for more information.
 
 Finally, play the exported game in Dolphin or your console's backup loader.  
 Enjoy!
@@ -43,3 +43,16 @@ Additional patches and tools for Corruption Randomizer
 <!-- Removed until working again --
 | [**__Corruption Save Location Patcher__**](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)  | On its own, Corruption Randomizer uses the same save slots as the vanilla Corruption game. To have the randomized game save to its own seperate save slots, you can use this patcher.<br>Can be used in conjuction with [these batch scripts](#Batch-Scripts-to-Build-an-WBFS-or-CISO-Image-with-SaveLocationPatcher) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go | [Home](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)<br>[Download](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher/releases) | -->
 
+
+## Playing on a Real Wii or Wii U Console
+Exporting the randomized game as WBFS is recommended if you plan to play this on a Wii/Wii U.  
+
+To play on a real Wii or Wii U console, you'll need to setup the Homebrew Channel, custom IOS, and a Wii backup loader.   
+**You can follow these steps at [Wii Hacks Guide](https://wii.hacks.guide/) to set that up on your console.**
+
+Wii backup loaders need the game to be placed in a [specific location](https://wii.hacks.guide/wii-loaders.html#game-directory-structure) on your portable drive.  
+On Windows, that file path is  
+```
+X:\wbfs\Metroid Prime 3 - Corruption [RM3E01]\RM3E01.wbfs
+```  
+(Replace `X` with your portable drive's letter.)  
