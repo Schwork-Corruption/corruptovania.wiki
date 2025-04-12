@@ -13,8 +13,9 @@ The randomizer is compatible with the standalone NTSC-U (R3ME01) and the PAL (R3
 It is not compatible with the *Metroid Prime: Trilogy* version of the game.
 
 ## Downloads and Installation 
-Dump your ISO image of the *Metroid Prime 3: Corruption* from disc.  
-You can follow [these instructions](<https://wii.guide/dump-games.html>) to obtain the game's ISO image using a Wii or Wii U.
+Dump your **ISO** image of the *Metroid Prime 3: Corruption* from disc.  
+NKit ISO is **not** supported and may cause issues.  
+You can follow [these instructions](<https://wii.guide/dump-games.html>) to obtain the game's ISO image using a Wii or Wii U.  
 
 Download and extract [the latest Corruptovania release](https://github.com/Schwork-Corruption/corruptovania/releases).
 
