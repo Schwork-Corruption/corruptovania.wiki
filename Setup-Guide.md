@@ -17,6 +17,7 @@ Download and extract [the latest Corruptovania release](https://github.com/Schwo
 
 Dump your **ISO** image of the *Metroid Prime 3: Corruption* from disc.  
 You can follow [these instructions](<https://wii.guide/dump-games.html>) to obtain the game's ISO image using a Wii or Wii U.  
+See [Input Validation](https://github.com/Schwork-Corruption/corruptovania/wiki/Input-Validation) to check if the ISO image is correct and valid.
 
 > [!Warning]
 > NKit ISO is **not** supported and will not work.
