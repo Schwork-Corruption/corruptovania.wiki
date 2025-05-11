@@ -14,7 +14,7 @@ Make sure the ISO you want to verify is in Dolphin's Game List, then right click
 
 In the new window, select the tab Verify and then press **Verify Integrity**. You should see `Good dump` in `Redump.org Status`.
 
-If you see `Bad Dump`, you should retry [dumping your game from disc](https://wii.hacks.guide/dump-games.html), and try again.
+If you see `Bad Dump`, you should retry [dumping your game from disc](https://wii.hacks.guide/dump-games.html), and verify again.
 
 ## Technical Information
 
