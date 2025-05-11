@@ -4,11 +4,11 @@ When an error happens when exporting the game, it's important to make sure the g
 Corruptovania only supports the standalone release of *Metroid Prime 3: Corruption* for NTSC-U (R3ME01) and the PAL (R3MP01) in the ISO format.   
 NKit ISO format is not supported!
 
-In order to verify the if ISO is valid, we recommend using [Dolphin Emulator](https://dolphin-emu.org/).
+In order to verify if the ISO is valid, we recommend using [Dolphin Emulator](https://dolphin-emu.org/).
 
 ![image](https://github.com/user-attachments/assets/b4b5f2c7-1038-45b5-a1c8-6a74d684960a)
 
-Make sure the ISO you want to verify is in Dolphin's Game List, then right click → Properties.
+Make sure the ISO you want to verify is in Dolphin's Game List, then right click the game → Properties.
 
 ![image](https://github.com/user-attachments/assets/35b483cd-f526-4827-882a-899233e48117)
 
