@@ -55,11 +55,11 @@ To play on a real Wii or Wii U console, you'll need to setup the Homebrew Channe
   * Then see [Wii Backup Loaders | Wii Hacks Guide](https://wii.hacks.guide/wii-loaders.html) for information on using Wii Backup Loaders.
 
 Wii backup loaders need the game to be placed in a [specific location](https://wii.hacks.guide/wii-loaders.html#game-directory-structure) on your portable drive.  
-On Windows, the file path NTSC-U is  
+On Windows, the file path the NTSC-U version is  
 ```
 X:\wbfs\Metroid Prime 3 - Corruption [RM3E01]\RM3E01.wbfs
 ```  
-The file path for PAL is
+The file path for the PAL version is
 ```
 X:\wbfs\Metroid Prime 3 - Corruption [R3MP01]\R3MP01.wbfs
 ```  
