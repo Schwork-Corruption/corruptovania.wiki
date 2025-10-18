@@ -50,14 +50,14 @@ Enjoy!
 
 | Tool | Description |
 |-------|-------------|
-| [**__PrimeHack__**](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)<br> | A fork of Dolphin Emulator that implements keyboard and mouse controls and dual-stick controller controls for the Metroid Prime games. <br> <br> **⚠️ WARNING** <br> - PrimeHack is not supported by Corruptovania. While Metroid Prime 3 Randomizer can be played with PrimeHack, you may be on your own if you encounter issues playing the randomizer with PrimeHack. <br> - The logic database is primarily intended for a real Wii/Wii U or an official release of Dolphin. Many tricks in the logic database may not be performable on PrimeHack. Do NOT submit tricks performed on PrimeHack to the logic database without confirming they work on a real Wii/Wii U or an official release of Dolphin.
+| [**__PrimeHack__**](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)<br> | A fork of Dolphin Emulator that implements keyboard and mouse controls and dual-stick controller controls for the Metroid Prime games. <br> <br> **⚠️ WARNING** <br> - PrimeHack is not supported by Corruptovania. While Corruption Randomizer can be played with PrimeHack, you may be on your own if you encounter issues playing the randomizer with PrimeHack. <br> - The logic database is primarily intended for a real Wii/Wii U or an official release of Dolphin. Many tricks in the logic database may not be possible on PrimeHack.
 
 
 ## Playing on a Real Wii or Wii U Console
 Exporting the randomized game as WBFS is recommended if you plan to play this on a Wii/Wii U.  
 
-To play on a real Wii or Wii U console, you'll need to setup the Homebrew Channel, custom IOS, and a Wii backup loader.   
-  * You can follow these steps at [Wii Hacks Guide](https://wii.hacks.guide/) to set up the Homebrew Chaannel and custom IOS.
+To play on a real Wii or Wii U console, you'll need to setup the Homebrew Channel, patched custom IOS, and a Wii backup loader.   
+  * You can follow these steps at [Wii Hacks Guide](https://wii.hacks.guide/) to set up the Homebrew Chaannel and patched custom IOS.
   * Then see [Wii Backup Loaders | Wii Hacks Guide](https://wii.hacks.guide/wii-loaders.html) for information on using Wii Backup Loaders.
 
 Wii backup loaders need the game to be placed in a [specific location](https://wii.hacks.guide/wii-loaders.html#game-directory-structure) on your portable drive.  
