@@ -38,14 +38,19 @@ Finally, play the exported game in Dolphin or your console's backup loader.
 Enjoy!
 
 ## Optional Add-Ons
-Additional patches and tools for Corruption Randomizer
+### Additional patches and tools for Corruption Randomizer
 
 | Addon | Description | Links |
 |-------|-------------|-------|
-| [**__MP3Update__**](https://github.com/MrMiguel211/MP3Update)<br> | **MP3Update is now included with Corruptovania!**<br>To apply it, enable it in your preset: `Game Modifications` → `Quality of Life` → `Enable MP3Update`<br><br>Randomizer-related fixes and improvement patches for Corruption, such as backing out of a flight destination, a menu HUD to prevent softlocks (Hold A, B, DPad-Down then Shake your Wii Remote and Nunchuk), allowing the peeks of some items via scanning certain objects, removing cutscenes, as well as various fixed crashes. Lists of individual changes can be found on the [Releases page](https://github.com/MrMiguel211/MP3Update/releases).| [Home](https://github.com/MrMiguel211/MP3Update) |
+| [**__MP3Update__**](https://github.com/MrMiguel211/MP3Update)<br> | **MP3Update is now included with Corruptovania!**<br>To apply it, enable it in your preset: `Game Modifications` → `Quality of Life` → `Enable MP3Update`<br><br>Randomizer-related fixes and improvement patches for Corruption, such as backing out of a flight destination, a menu HUD to prevent softlocks (Hold A, B, DPad-Down then Shake your Wii Remote and Nunchuk), allowing the peeks of some items via scanning certain objects, removing cutscenes, as well as various fixed crashes. Lists of individual changes can be found on the project's [Releases page](https://github.com/MrMiguel211/MP3Update/releases).| (Built into Corruptovania) |
 | [**__MPItemTracker__**](https://github.com/UltiNaruto/MPItemTracker) | An automatic item tracker that can be used with Corruption Randomizer in Dolphin.<br>While Corruptovania has its own automatic item tracker, this tracker is displayed on-top of Dolphin rather than in a separate window. | [Home](https://github.com/UltiNaruto/MPItemTracker)<br>[Download](https://github.com/UltiNaruto/MPItemTracker/releases) |
-<!-- Removed until working again --
-| [**__Corruption Save Location Patcher__**](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)  | On its own, Corruption Randomizer uses the same save slots as the vanilla Corruption game. To have the randomized game save to its own seperate save slots, you can use this patcher.<br>Can be used in conjuction with [these batch scripts](#Batch-Scripts-to-Build-an-WBFS-or-CISO-Image-with-SaveLocationPatcher) to conveniently patch the save slot location and create a WBFS or CISO (compressed ISO) image in one go | [Home](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher)<br>[Download](https://github.com/UltiNaruto/CorruptionSaveLocationPatcher/releases) | -->
+| [**__Gyro Controller Profile for Dolphin__**](https://github.com/SpoinKoza/DolphinProfiles/blob/master/Windows/Wiimote/SDL%20(20941%2B)/Metroid%20Prime%203%20%26%20Trilogy%20-%20Gyro.ini) | A controller profile for Dolphin Emulator that uses controller motion gyro sensors to emulate the pointer controls needed by the game.<br>This was intended for a Switch Pro Controller, but can likely be used with a DualShock 4/DualSense controller with simple changes.<br>Place in (Dolphin Emulator User Folder)\Config\Profiles\Wiimote  | [Download](https://github.com/SpoinKoza/DolphinProfiles/blob/master/Windows/Wiimote/SDL%20(20941%2B)/Metroid%20Prime%203%20%26%20Trilogy%20-%20Gyro.ini) |
+
+### Unsupported Tools
+
+| Tool | Description |
+|-------|-------------|
+| [**__PrimeHack__**](https://forums.dolphin-emu.org/Thread-fork-primehack-fps-controls-and-more-for-metroid-prime)<br> | A fork of Dolphin Emulator that implements keyboard and mouse controls and dual-stick controller controls for the Metroid Prime games. <br> <br> **⚠️ WARNING** <br> - PrimeHack is not supported by Corruptovania. While Metroid Prime 3 Randomizer can be played with PrimeHack, you may be on your own if you encounter issues playing the randomizer with PrimeHack. <br> - The logic database is primarily intended for a real Wii/Wii U or an official release of Dolphin. Many tricks in the logic database may not be performable on PrimeHack. Do NOT submit tricks performed on PrimeHack to the logic database without confirming they work on a real Wii/Wii U or an official release of Dolphin.
 
 
 ## Playing on a Real Wii or Wii U Console
