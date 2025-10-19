@@ -37,6 +37,10 @@ To export the game, click `Export Game`. Follow the prompts to export your rando
 Finally, play the exported game in Dolphin or your console's backup loader.  
 Enjoy!
 
+> [!Warning]
+> Corruption Randomizer uses the *same* save slots as the official vanilla game.  
+> Take care when deleting or overwriting save data!
+
 ## Optional Add-Ons
 ### Additional patches and tools for Corruption Randomizer
 
